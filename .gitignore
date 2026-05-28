@@ -1,0 +1,17 @@
+# MATLAB files
+*.asv
+*.slxc
+slprj/
+*.log
+*.meta
+*.cache
+
+# Arduino files
+build/
+bin/
+*.hex
+*.elf
+
+# OS files
+.DS_Store
+Thumbs.db
